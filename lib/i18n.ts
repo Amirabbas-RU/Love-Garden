@@ -17,8 +17,9 @@ export function tr(value: L | string, lang: Lang): string {
 export const S = {
   skip: l("Skip to content", "پرش به محتوا"),
   homeWordmark: l("Love Garden", "باغ عشق"),
-  heroLine1: l("Say it with", "با گل‌ها بگو"),
-  heroLine2: l("flowers.", "عشق را."),
+  heroBefore: l("Say it with", "با"),
+  heroAccent: l("flowers.", "گل‌ها"),
+  heroAfter: l("", "بگو"),
   createColor: l("Create a bouquet", "یک دسته گل بساز"),
   blackWhite: l("Black & white", "سیاه و سفید"),
   exploreGarden: l("Explore the garden", "باغ را ببین"),

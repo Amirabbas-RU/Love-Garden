@@ -7,6 +7,7 @@ import FlowerArtwork from "@/components/bouquet/FlowerArtwork";
 import T from "@/components/T";
 import { S } from "@/lib/i18n";
 import type { Bouquet } from "@/types/bouquet";
+import { getLang } from "@/lib/lang";
 
 const caveat = Caveat({ subsets: ["latin"], weight: "700", display: "swap" });
 export const metadata = { alternates: { canonical: "/" } };
@@ -21,7 +22,8 @@ const welcomeBouquet: Bouquet = {
   presentation: { ribbon: "rose", wrapping: "cream", tag: "", card: "classic" },
 };
 
-export default function Home() {
+export default async function Home() {
+  const lang = await getLang();
   return (
     <div className="home-shell">
       <div className="home-floral-backdrop" aria-hidden="true" />
@@ -29,7 +31,12 @@ export default function Home() {
       <main id="main-content">
         <section className="home-hero">
           <div className="hero-copy">
-            <h1 className={caveat.className}><T of={S.heroLine1} /><br /><em><T of={S.heroLine2} /></em></h1>
+            <h1 className={caveat.className}>
+              <T of={S.heroBefore} />{" "}
+              {lang === "fa"
+                ? <><em><T of={S.heroAccent} /></em> <T of={S.heroAfter} /></>
+                : <><br /><em><T of={S.heroAccent} /></em></>}
+            </h1>
             <div className="hero-actions">
               <Button asChild size="lg" className="home-action"><Link href="/bouquet?mode=color"><Heart aria-hidden="true" /> <T of={S.createColor} /></Link></Button>
               <Button asChild size="lg" variant="outline" className="home-action"><Link href="/bouquet?mode=mono"><Feather aria-hidden="true" /> <T of={S.blackWhite} /></Link></Button>
