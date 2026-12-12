@@ -1,4 +1,4 @@
-.footer { position: relative; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; column-gap: 18px; width: 100%; margin: 0 auto; padding: 8px 0 12px; color: #736e64; font-size: 12px; }
+.footer { position: relative; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; column-gap: 18px; width: 100%; margin: auto auto 0; padding: 8px 0 12px; color: #736e64; font-size: 12px; }
 .maker { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 5px; min-height: 44px; margin: 0; }
 .maker a { display: inline-flex; align-items: center; min-height: 44px; color: #744354; text-decoration: underline; text-decoration-color: #74435450; text-underline-offset: 4px; }
 .maker a:hover { text-decoration-color: currentColor; }
